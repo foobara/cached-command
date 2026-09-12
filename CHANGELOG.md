@@ -1,3 +1,7 @@
+## [1.0.1] - 2026-09-11
+
+- Handle removed JSON.fast_generate
+
 ## [1.0.0] - 2025-07-21
 
 - Add .reset_all for test suites

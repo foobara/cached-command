@@ -49,7 +49,7 @@ module Foobara
 
         FileUtils.mkdir_p(basedir)
 
-        File.write(file_path, JSON.fast_generate(data))
+        File.write(file_path, JSON.generate(data))
         cache[key] = data
       end
     end

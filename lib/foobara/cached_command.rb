@@ -7,7 +7,7 @@ module Foobara
   module CachedCommand
     class << self
       def reset_all
-        Foobara.raise_if_production!("reset_all")
+        Foobara.raise_if_production!
 
         FileUtils.rm_rf "tmp/cached_command/"
         Foobara::CachedCommand.cache.clear
