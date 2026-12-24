@@ -1,3 +1,7 @@
+## [1.0.2] - 2026-12-24
+
+- Remove 4.1 upper-bound on Ruby
+
 ## [1.0.1] - 2026-09-11
 
 - Handle removed JSON.fast_generate
